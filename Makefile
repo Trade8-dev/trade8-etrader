@@ -7,7 +7,7 @@
 #
 # Self-contained dev controls for THIS dart app (scaffold). Sources the root .env for
 # fleet env, guarantees the dev infra, and uses an ABSOLUTE
-# Binary paths are enrollment-recorded (BINPATH-1: captain:binary:{service_type}).
+# Binary paths are enrollment-recorded (captain:binary:{service_type}).
 SHELL := /bin/bash
 
 .PHONY: help build test clean
